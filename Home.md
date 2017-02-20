@@ -32,4 +32,11 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 | 8 | Suunnitelma | 2 | 2 | Kaikki |
 | 8 | Mockups | 2 | 2 | Tatu |
 | 9 | Tietodon Kerääminen/hankinta | 3 | 3 | Kaikki |
+| 10 | Grafiikan tekoa | 4 | 4 | Ekaterina |
+| 11 | Olio-luokat | 4 | 4 | Kaikki |
+| 12 | Tiedoston tallentaminen ja lukeminen | 4 | 4 | Kaikki |
+| 13 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
+| 14 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
+| 15 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
+| 16 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
 
