@@ -27,6 +27,7 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 ###Työnjako
 
 | Viikko | Tehtävä | suun(h) | Tote(h) | Vastuu |
+| ---------- | -------------- |-------|-------|----------|
 | 7 | Ryhmä ja aihe | 1 | 1 | Kaikki |
 | 8 | Suunnitelma | 2 | 2 | Kaikki |
 | 8 | Mockups | 2 | 2 | Tatu |
