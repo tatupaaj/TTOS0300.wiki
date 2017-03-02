@@ -22,7 +22,7 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Kaavio
 
-()[OlioHarjoitusTyö.jpg]
+![](OlioHarjoitusTyö.jpg)
 
 ###Työnjako
 
