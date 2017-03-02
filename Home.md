@@ -42,4 +42,4 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Mockup
 
-[Linkki mockuppiin](https://ninjamock.com/s/X65QJ)
+[Linkki mockuppiin. (Vinkki! Avaa uuteen välilehteen.)](https://ninjamock.com/s/X65QJ)
