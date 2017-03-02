@@ -22,7 +22,7 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Kaavio
 
-
+()[OlioHarjoitusTyö.jpg]
 
 ###Työnjako
 
@@ -40,3 +40,6 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 | 15 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
 | 16 | Harjotustyön tekeminen | 8 | 8 | Kaikki |
 
+###Mockup
+
+()[]
