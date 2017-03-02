@@ -42,4 +42,4 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Mockup
 
-[Linkki mockuppiin](https://www.fluidui.com/editor/live/livePreview/cF9iZTVaWE5YVksxRW1oaEhCb3ZTOERwU1pVSDNHSDNSQg==)
+[Linkki mockuppiin](https://ninjamock.com/s/X65QJ)
