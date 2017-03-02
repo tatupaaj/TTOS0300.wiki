@@ -22,7 +22,7 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Kaavio
 
-![](OlioHarjoitusTyö.jpg)
+![](https://github.com/tatupaaj/TTOS0300/blob/master/OlioHarjoitusTy%C3%B6.jpg.JPG)
 
 ###Työnjako
 
@@ -42,4 +42,4 @@ Käytämme kielinä XAML ja C#. Peli tehdään WPF-sovelluksena.
 
 ###Mockup
 
-()[]
+![]()
